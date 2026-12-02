@@ -91,8 +91,8 @@ Accept: application/json
     
     "associationId": "123e4567-e89b-12d3-a456-426614174000",
 
-    "examCode": "NE-3F-N1",
-    "examCodePath": "/EIND/SE/Toets1"
+    "examCode": "REK-2F",
+    "examCodePath": "/EIND/SE/T1"
 }
 
 ```

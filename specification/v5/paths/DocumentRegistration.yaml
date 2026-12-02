@@ -85,11 +85,11 @@ post:
             examCode:
               type: string
               description: Code of the exam.
-              example: "NE-3F-N1"
+              example: "REK-2F"
             examCodePath:
               type: string
               description: Path to the exam code.
-              example: "/EIND/SE/Toets1"
+              example: "/EIND/SE/T1"
             examComponentOfferingId:
               type: string
               format: uuid
