@@ -27,6 +27,11 @@ properties:
     type: string
     description: Path to the exam code.
     example: "/EIND/SE/T1"    
+  sequenceCode:
+    type: string
+    description: |
+      The transaction number for the person within the SIS for example the loopbaannummer or an opleidingsblad
+    example: "1.2"
   studentNumber:
     type: string
     description: Identifies the student number of the person related to the document.

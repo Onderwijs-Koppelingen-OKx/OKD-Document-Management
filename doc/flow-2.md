@@ -133,6 +133,7 @@ Content-Type: application/json
             "examCode": "MEDIAK3-W1",
             "examCodePath": "/EIND/SE/T1",
             "examName": "Examen Mediabeheer K3-W1",
+            "sequenceCode": "1.2",
             "receivedDate": "2026-01-13",
             "registrationDate": "2026-01-16"
         }
@@ -178,8 +179,10 @@ Speciaal voor examendocumenten:
 * "examComponentOffering": component offering id van examen. 
 * "examName": examennaam bv: "Examen Mediabeheer K3-W1" (hoeven niet altijd gevuld te zijn)
 * "examCode": examencode bv: "MEDIAK3-W1" (hoeven niet altijd gevuld te zijn)
+* "sequenceCode": volgnummer van de inschrijving in het SIS, bijvoorbeeld het loopbaannummer of opleidingsblad bv: "1.2" (optioneel, alleen bij een examenresultaat dat aan een inschrijving gekoppeld is)
 
 ## Remarks
+- Als identificatie van de juiste inschrijving heeft "associationId" (in het pad) de voorkeur. Indien deze niet beschikbaar is kan "sequenceCode" gebruikt worden.
 - Berichten van maximaal 1 GB ondersteunen. Als we in de toekomst meer dan 1 GB willen ondersteunen, dan moet de metadata en het bestand apart gestuurd worden.
 - Het is wenselijk om examComponentOffering verplicht te hebben bij het toevoegen van examenresultaat (bijv. gemaakt werk), maar dit is technisch niet nu mogelijk omdat deze data er niet altijd zal zijn.
 
