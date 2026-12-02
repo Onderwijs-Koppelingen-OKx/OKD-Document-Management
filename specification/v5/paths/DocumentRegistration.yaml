@@ -93,7 +93,7 @@ post:
             examComponentOfferingId:
               type: string
               format: uuid
-              description: Identifier of the exam conponent offering.
+              description: Identifier of the exam component offering.
           anyOf:
             - personId
             - studentNumber
