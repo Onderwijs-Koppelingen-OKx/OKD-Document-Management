@@ -47,13 +47,13 @@ Content-Type: application/json
     "offeringId": "c9c3875b-0c6b-435a-a8a4-211bf66620b5",
     "primaryCode": {
         "codeType": "offeringCode",
-        "code": "INFOMQNM-20FS"
+        "code": "NED-CE-3F"
     },
     "offeringType": "component",
     "name": [
         {
             "language": "nl-NL",
-            "value": "Examen Mediabeheer K3-W1"
+            "value": "Centraal Examen Rekenen 3F"
         }
     ],
     "description": [
@@ -130,9 +130,9 @@ Content-Type: application/json
             "retentionPeriodSuggestion": "3Y",
             "examDateTime": "2021-12-15T11:05:04Z",
             "examComponentOffering": "c9c3875b-0c6b-435a-a8a4-211bf66620b5",
-            "examCode": "MEDIAK3-W1",
+            "examCode": "REK-2F",
             "examCodePath": "/EIND/SE/T1",
-            "examName": "Examen Mediabeheer K3-W1",
+            "examName": "Rekenen 2F",
             "sequenceCode": "1.2",
             "receivedDate": "2026-01-13",
             "registrationDate": "2026-01-16"
@@ -177,8 +177,8 @@ Het OOAPI uitbreidingsmechanisme van consumers wordt gebruikt voor extra informa
 Speciaal voor examendocumenten:
 * "examDateTime": datum wanneer examen afgenomen is. Wanneer tijd onbekend is, dan 12:00 aanhouden.
 * "examComponentOffering": component offering id van examen. 
-* "examName": examennaam bv: "Examen Mediabeheer K3-W1" (hoeven niet altijd gevuld te zijn)
-* "examCode": examencode bv: "MEDIAK3-W1" (hoeven niet altijd gevuld te zijn)
+* "examName": examennaam bv: "Rekenen 2F" (hoeven niet altijd gevuld te zijn)
+* "examCode": examencode bv: "REK-2F" (hoeven niet altijd gevuld te zijn)
 * "sequenceCode": volgnummer van de inschrijving in het SIS, bijvoorbeeld het loopbaannummer of opleidingsblad bv: "1.2" (optioneel, alleen bij een examenresultaat dat aan een inschrijving gekoppeld is)
 
 ## Remarks
