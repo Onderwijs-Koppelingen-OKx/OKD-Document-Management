@@ -18,15 +18,20 @@ properties:
   examName:
     type: string
     description: Examennaam
-    example: "Examen Mediabeheer K3-W1"
+    example: "Rekenen 2F"
   examCode:
     type: string
     description: Examencode
-    example: "MEDIAK3-W1"
+    example: "REK-2F"
   examCodePath:
     type: string
     description: Path to the exam code.
     example: "/EIND/SE/T1"    
+  sequenceCode:
+    type: string
+    description: |
+      The transaction number for the person within the SIS for example the loopbaannummer or an opleidingsblad
+    example: "1.2"
   studentNumber:
     type: string
     description: Identifies the student number of the person related to the document.

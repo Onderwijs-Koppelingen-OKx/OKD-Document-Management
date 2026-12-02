@@ -91,8 +91,8 @@ Accept: application/json
     
     "associationId": "123e4567-e89b-12d3-a456-426614174000",
 
-    "examCode": "NE-3F-N1",
-    "examCodePath": "/EIND/SE/Toets1"
+    "examCode": "REK-2F",
+    "examCodePath": "/EIND/SE/T1"
 }
 
 ```
@@ -143,7 +143,7 @@ Response:
 - als identificatie van de student heeft "personId" de voorkeur. Indien deze niet beschikbaar is kan "studentNumber" gebruikt worden
 - als identificatie van de juiste inschrijving heeft "associationId" de voorkeur. Indien deze niet beschikbaar is kan "sequenceCode" gebruikt worden
 - als het document niet aan de inschrijving gekoppeld hoeft te zijn (algemeen persoonlijk document, inschrijving overstijgend), dan is het weglaten van associationId en sequenceCode de indicatie dat het document aan de persoon toegevoegd wordt ipv inschrijving
-- Indien het toetsmoment bekend is waar het resultaat betrekking op heeft dan kan het document (resultaatbijlage) op de juiste plek geregistreerd worden met de examComponentOfferingId en de personId of studentNumber.Als het toetsmoment of de studuent niet gevonden kan worden wordt een foutmelding gegeven. Zie voorbeeld 1 (resultaatbijlage)
+- Indien het toetsmoment bekend is waar het resultaat betrekking op heeft dan kan het document (resultaatbijlage) op de juiste plek geregistreerd worden met de examComponentOfferingId en de personId of studentNumber. Als het toetsmoment of de student niet gevonden kan worden wordt een foutmelding gegeven. Zie voorbeeld 1 (resultaatbijlage)
 - Alternatief is om op basis van examCode, examCodePath en de receivedDate een document (resultaatbijlage) op de juiste plek te registreren. Indien dit niet lukt, wordt er een foutmelding gegeven. De poging wordt bepaald op basis van de receivedDate. Als dit niet te bepalen is wordt de laatste poging gebruikt. Zie voorbeeld 2 (resultaatbijlage)
 - voor het registreren van een document bij een toetsmoment (bijv. procesverbaal of presentielijst) moet alleen de examComponentOfferingId worden aangeboden. Als het toetsmoment gevonden kan worden obv dit uuid wordt het document bij dit toetsmoment geregistreerd. Als het toetsmoment niet gevonden kan worden wordt een foutmelding gegeven
 - De inhoud van de documenten wordt niet aangeboden, alleen de registratie dat het document bestaat en aan het dossier van de student inschrijving toegevoegd kan worden
