@@ -101,7 +101,7 @@ Specifiek voor de student info: (kan het dms vast een student aanmaken als id on
 * "studentNumber": "1234567",
 
 ## Verwerking in DMS
-Het DMS kan zelf bepalen hoe de documenten opgeslagen en verwerkt worden: of in een apart BPV-dossier of alles onder het student inschrijvingsdossier. De associationId is het uuid van de bpv en kan gebruikt worden bij opslaan in BPV-dossier.
+Het DMS kan zelf bepalen hoe de documenten opgeslagen en verwerkt worden: of in een apart BPV-dossier of alles onder het student inschrijvingsdossier. De path parameter associationId in de URI is het uuid van de bpv en kan gebruikt worden bij opslaan in BPV-dossier. De associationId in het JSON-request is van de bijbehorende verbintenis. 
 
 ## Remarks
 - Berichten van maximaal 1 GB ondersteunen. Als we in de toekomst meer dan 1 GB willen ondersteunen, dan moet de metadata en het bestand apart gestuurd worden.
