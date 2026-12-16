@@ -47,7 +47,7 @@ Content-Type: application/json
     "offeringId": "c9c3875b-0c6b-435a-a8a4-211bf66620b5",
     "primaryCode": {
         "codeType": "offeringCode",
-        "code": "NED-CE-3F"
+        "code": "REK-CE-3F"
     },
     "offeringType": "component",
     "name": [
