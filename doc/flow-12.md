@@ -104,6 +104,43 @@ Response:
 }
 ```
 
+voorbeeld 3 (voor resultaatbijlage in het examendossier, zonder toetsmoment of toetscode) :
+```
+POST .../okd/v1/documents/_registerdmsdocument
+Host: api.yourdomain.com
+Content-Type: application/json
+Content-Length: xxxxx
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9...
+Accept: application/json
+
+
+{
+    "dmsDocumentId": "3f6c1a2e-9b4d-4e8a-b7c5-2d1e0f9a8b7c",
+    
+    "documentName": "Toets-4-20260102-100245.pdf",
+    "format": "application/pdf",
+    "documentSize": 243857,
+    "description": "Toets ingescanned",
+    "receivedDate": "2026-01-05",
+    "registrationDate": "2026-01-02",
+
+    "documentType": "examination",
+    "documentSubtype": "Toetsresultaat",
+
+    "studentNumber": "200145",
+
+    "sequenceCode": "1.1"
+}
+
+```
+
+Response:
+```
+{
+    "documentId": "c2a8e4f1-6d3b-4a9e-8f7c-5b1d2e3a4f60"
+}
+```
+
 voorbeeld (voor procesverbaal) :
 ```
 POST .../okd/v1/documents/_registerdmsdocument
@@ -145,6 +182,7 @@ Response:
 - als het document niet aan de inschrijving gekoppeld hoeft te zijn (algemeen persoonlijk document, inschrijving overstijgend), dan is het weglaten van associationId en sequenceCode de indicatie dat het document aan de persoon toegevoegd wordt ipv inschrijving
 - Indien het toetsmoment bekend is waar het resultaat betrekking op heeft dan kan het document (resultaatbijlage) op de juiste plek geregistreerd worden met de examComponentOfferingId en de personId of studentNumber.Als het toetsmoment of de studuent niet gevonden kan worden wordt een foutmelding gegeven. Zie voorbeeld 1 (resultaatbijlage)
 - Alternatief is om op basis van examCode, examCodePath en de receivedDate een document (resultaatbijlage) op de juiste plek te registreren. Indien dit niet lukt, wordt er een foutmelding gegeven. De poging wordt bepaald op basis van de receivedDate. Als dit niet te bepalen is wordt de laatste poging gebruikt. Zie voorbeeld 2 (resultaatbijlage)
+- Als het toetsmoment en de toetscode niet bekend zijn, kan een document (resultaatbijlage) met alleen de student (personId of studentNumber) en de inschrijving (associationId of sequenceCode) geregistreerd worden. Het document wordt dan als algemeen document in het examendossier van de student, bij de inschrijving, geregistreerd. Dit kan het DMS ook gebruiken als registratie via examComponentOfferingId of examCode/examCodePath een foutmelding geeft. Zie voorbeeld 3 (resultaatbijlage)
 - voor het registreren van een document bij een toetsmoment (bijv. procesverbaal of presentielijst) moet alleen de examComponentOfferingId worden aangeboden. Als het toetsmoment gevonden kan worden obv dit uuid wordt het document bij dit toetsmoment geregistreerd. Als het toetsmoment niet gevonden kan worden wordt een foutmelding gegeven
 - De inhoud van de documenten wordt niet aangeboden, alleen de registratie dat het document bestaat en aan het dossier van de student inschrijving toegevoegd kan worden
 
